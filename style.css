@@ -9,3 +9,6 @@ button {
     font-size: 16px;
     cursor: pointer;
 }
+body{
+    background: #1e90ff;
+}

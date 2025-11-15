@@ -1,3 +1,5 @@
 function sayHello() {
-    alert("Привіт! Це працює!");
+    alert(".........");
+    const photo = document.getElementById("myPhoto");
+    photo.style.display = "block"; // показати
 }
